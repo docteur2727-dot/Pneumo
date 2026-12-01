@@ -1,0 +1,17 @@
+{
+  "name": "Clinic Dr Bendriss",
+  "short_name": "Clinic Bendriss",
+  "description": "Gestion du cabinet de pneumologie",
+  "start_url": "./clinic-bendriss.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f8fb",
+  "theme_color": "#0a89c6",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
